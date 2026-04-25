@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust | Your Personal Travel Recommendation</title>
+    <meta name="description" content="Discover your next adventure with Wanderlust. Get personalized travel recommendations based on your vibes.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo">Wanderlust</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="#recommend" class="btn btn-primary">Get Started</a>
+    </nav>
+
+    <header class="hero">
+        <h1>Explore the Unexplored</h1>
+        <p>Your journey begins with a single click. Let us find the perfect destination for your next unforgettable memory.</p>
+        
+        <div class="search-container glass" id="recommend">
+            <div class="search-box">
+                <select id="vibe" class="search-input">
+                    <option value="" disabled selected>Select your vibe...</option>
+                    <option value="beach">Tropical Beach</option>
+                    <option value="city">Vibrant City</option>
+                    <option value="temple">Ancient Temple</option>
+                </select>
+                <select id="budget" class="search-input">
+                    <option value="" disabled selected>Budget Range...</option>
+                    <option value="budget">Budget Friendly</option>
+                    <option value="mid">Mid Range</option>
+                    <option value="luxury">Luxury</option>
+                </select>
+                <button onclick="getRecommendation()" class="btn btn-primary">Find My Trip</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="section" id="results-section" style="display: none;">
+        <div class="section-title">
+            <h2 id="recommendation-title">Recommended for You</h2>
+            <p>Based on your preferences, we think you'll love these places.</p>
+        </div>
+        <div class="destinations-grid" id="recommendations-grid">
+            <!-- Results will be injected here -->
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-title">
+            <h2>Trending Destinations</h2>
+            <p>Handpicked gems from around the globe.</p>
+        </div>
+        <div class="destinations-grid">
+            <!-- Beaches -->
+            <div class="card glass">
+                <img src="images/beach1.jpg" alt="Bora Bora" class="card-img">
+                <div class="card-content">
+                    <span class="card-tag">Beach</span>
+                    <h3>Bora Bora</h3>
+                    <p>Crystal clear waters and luxury overwater bungalows.</p>
+                </div>
+            </div>
+            <div class="card glass">
+                <img src="images/beach2.jpg" alt="Goa" class="card-img">
+                <div class="card-content">
+                    <span class="card-tag">Beach</span>
+                    <h3>Goa, India</h3>
+                    <p>Sun-kissed beaches and vibrant coastal culture.</p>
+                </div>
+            </div>
+            <!-- Temples -->
+            <div class="card glass">
+                <img src="images/temple 1.jpg" alt="Bali" class="card-img">
+                <div class="card-content">
+                    <span class="card-tag">Temple</span>
+                    <h3>Bali, Indonesia</h3>
+                    <p>Ancient spiritual temples nestled in lush greenery.</p>
+                </div>
+            </div>
+            <div class="card glass">
+                <img src="images/temple 2.jpg" alt="Kyoto" class="card-img">
+                <div class="card-content">
+                    <span class="card-tag">Temple</span>
+                    <h3>Kyoto, Japan</h3>
+                    <p>Serene shrines and traditional Japanese architecture.</p>
+                </div>
+            </div>
+            <!-- Cities -->
+            <div class="card glass">
+                <img src="images/paris.jpg" alt="Paris" class="card-img">
+                <div class="card-content">
+                    <span class="card-tag">City</span>
+                    <h3>Paris, France</h3>
+                    <p>The global center of art, fashion, and gastronomy.</p>
+                </div>
+            </div>
+            <div class="card glass">
+                <img src="images/london.jpg" alt="London" class="card-img">
+                <div class="card-content">
+                    <span class="card-tag">City</span>
+                    <h3>London, UK</h3>
+                    <p>A historic city with a mix of modern and classic landmarks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 50px 5%; border-top: 1px solid var(--glass-border); text-align: center;">
+        <div class="logo" style="margin-bottom: 1rem;">Wanderlust</div>
+        <p style="color: var(--text-muted);">&copy; 2026 Wanderlust Travel. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
